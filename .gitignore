@@ -1,0 +1,6 @@
+system_dump/
+*.img
+*.raw
+*.zip
+force_extract.sh
+mnt_dlkm/
