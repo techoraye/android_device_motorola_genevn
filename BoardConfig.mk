@@ -71,4 +71,6 @@ TARGET_KERNEL_PLATFORM_TARGET := ums9230
 TARGET_KERNEL_PLATFORM_TARGET := ums9230
 KERNEL_BUILD_OUT_PREFIX := out/kernel/
 
-include $(LOCAL_PATH)/BoardConfigVendor.mk
+include device/motorola/genevn/BoardConfigVendor.mk
+
+include device/motorola/genevn/BoardConfigVendor.mk
